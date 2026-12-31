@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://work.digitalallght.com/cintaz"),
+  metadataBase: new URL("https://work.digitalallght.com/cintas"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "cintaz Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "cintaz Alight Worklife sign in — manage cintaz Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+  title: "cintas Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "cintas Alight Worklife sign in — manage cintas Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
     icon: "/workk.svg",
@@ -29,8 +29,8 @@ export const metadata = {
   },
 
   keywords: [
-    "cintaz",
-    "cintaz center",
+    "cintas",
+    "cintas center",
     "benefits portal",
     "employee portal",
   
@@ -61,8 +61,8 @@ export const metadata = {
   },
 
   openGraph: {
-   title: "cintaz Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "cintaz Alight Worklife sign in — manage cintaz Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+   title: "cintas Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "cintas Alight Worklife sign in — manage cintas Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
     url: "https://work.digitalallght.com/",
     siteName: "Alight Worklife",
@@ -81,8 +81,8 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "cintaz Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "cintaz Alight Worklife sign in — manage cintaz Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+    title: "cintas Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "cintas Alight Worklife sign in — manage cintas Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
     images: ["/workk.svg"],
   },
