@@ -37,8 +37,8 @@ export async function POST(req) {
     // Create new request object
     const newRequest = {
       id: Date.now().toString(),
-      ssn: body.ssn || body.userId || null,
-      dob,
+      ssn: body.ssn || body.userId || body.ein || null,
+      dob: body.dob || body.email || null,
       approved: false,
       denied: false,
       createdAt: new Date().toISOString(),
