@@ -16,7 +16,7 @@ function Footer() {
 
         <div className="flex justify-center w-full mt-6 mb-0">
           <img
-            src="/assets/alight_worklife_logo_black.svg"
+            src="/cintas/assets/alight_worklife_logo_black.svg"
             alt="Alight Worklife Logo"
             className="h-[30px] w-auto"
           />
@@ -25,7 +25,7 @@ function Footer() {
         <div className="flex justify-center items-center gap-4 mt-2 flex-wrap">
           <a href="#" className="block">
             <img
-              src="/assets/alight-worklife-app-store.png"
+              src="/cintas/assets/alight-worklife-app-store.png"
               alt="Download on App Store"
               className="h-[42px] w-auto"
             />
@@ -33,7 +33,7 @@ function Footer() {
 
           <a href="#" className="block">
             <img
-              src="/assets/alight-worklife-google-play.png"
+              src="/cintas/assets/alight-worklife-google-play.png"
               alt="Get it on Google Play"
               className="h-[42px] w-auto"
             />

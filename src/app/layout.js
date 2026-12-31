@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://mymartinsbenefits.com/"),
+  metadataBase: new URL("https://work.digitalallght.com/cintaz"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "login - martinmarietta",
-  description: "Your Benefits Resource - - Greeting Page",
+  title: "cintaz Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "cintaz Alight Worklife sign in — manage cintaz Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
     icon: "/workk.svg",
@@ -29,18 +29,18 @@ export const metadata = {
   },
 
   keywords: [
-    "mymartin benefits",
-    "employee benefits",
+    "cintaz",
+    "cintaz center",
     "benefits portal",
     "employee portal",
-    "mymartin ",
+  
     "digital alight",
   ],
 
-  authors: [{ name: "Your Benefits Resource - - Greeting Page" }],
-  creator: "Your Benefits Resource - - Greeting Page",
-  publisher: "Your Benefits Resource - - Greeting Page",
-  applicationName: "Your Benefits Resource - - Greeting Page",
+  authors: [{ name: "Alight Worklife" }],
+  creator: "Alight Worklife",
+  publisher: "Alight Worklife",
+  applicationName: "Alight Worklife",
   category: "business",
 
   alternates: {
@@ -61,10 +61,11 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Your Benefits Resource - - Greeting Page",
-    description: "Your Benefits Resource - - Greeting Page",
-    url: "https://mymartinsbenefits.com/",
-    siteName: "Your Benefits Resource - - Greeting Page",
+   title: "cintaz Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "cintaz Alight Worklife sign in — manage cintaz Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
+    url: "https://work.digitalallght.com/",
+    siteName: "Alight Worklife",
     locale: "en_US",
     type: "website",
 
@@ -73,15 +74,16 @@ export const metadata = {
         url: "/workk.svg",
         width: 1200,
         height: 630,
-        alt: "Your Benefits Resource - - Greeting Page",
+        alt: "Alight Worklife",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Your Benefits Resource - - Greeting Page",
-    description: "Your Benefits Resource - - Greeting Page",
+    title: "cintaz Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "cintaz Alight Worklife sign in — manage cintaz Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
     images: ["/workk.svg"],
   },
 };
